@@ -14,8 +14,7 @@ class Human:
     def __str__(self):
         return f"Human {self.name} age={self.age} energy={self.energy}"
 
-human1 = Human ()
-print (repr(human1))
+
 if __name__ == '__main__':
     human2 = Human (name = 'Human')
     human1 = Human()
