@@ -26,6 +26,6 @@ class Robot:
         else:
             self.energy = super_energy
             return 0
-if __name__ == '__main__':
-    robot = Robot ()
-    robot.display()
+
+
+# ACTIVITY 4 : Objects
